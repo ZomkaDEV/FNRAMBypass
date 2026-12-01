@@ -1,0 +1,9 @@
+Package: dev.zomka.fnrambypass
+Name: FNRAMBypass
+Version: 0.0.1
+Architecture: iphoneos-arm64
+Description: Spoofs physical RAM so Fortnite's device support check passes.
+Maintainer: Zomka
+Author: Zomka
+Section: Tweaks
+Depends: mobilesubstrate
